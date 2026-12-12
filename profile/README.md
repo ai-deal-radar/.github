@@ -9,8 +9,8 @@
 
 <!-- LATEST_MANUAL_START -->
 - 📖 **GitHub 完整手册库**：👉 [ai-deal-radar/daily-manuals](https://github.com/ai-deal-radar/daily-manuals)
-- 🆕 **最新一期（2026.12.11）**：👉 [2026.12.11 深度实操手册（豆包教师6月会员 · MiniMax M4 · 天翼云 · 联通云 · Ola.cv 等 7 条）](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-11.md)
-- ⚡ **国内极速免登录版（飞书知识库）**：👉 [点此免登录直接阅读](https://zcnzd0xj1aj1.feishu.cn/wiki/Hexewbaxhi2PqKkMVmocOo2qn9g)
+- 🆕 **最新一期（2026.12.12）**：👉 [2026.12.12 深度实操手册（字节扣子日领120积分、Vercel限免Meta Muse剩3天、腾讯WorkBuddy混元延期至年底、腾讯云1+3月服务器、阿里Qoder免费4C8G云电脑）](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-12.md)
+- ⚡ **国内极速免登录版（飞书知识库）**：👉 [点此免登录直接阅读](https://zcnzd0xj1aj1.feishu.cn/wiki/Oh1dwYEaVi2OI5kNXBDcLQRKnZc)
 <!-- LATEST_MANUAL_END -->
 
 ---
