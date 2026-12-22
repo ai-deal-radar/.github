@@ -1,62 +1,57 @@
 # 📡 AI 羊毛雷达（@AI羊毛雷达）
 
-> **我是雷达喵，每天实核全球 AI 福利与官方排除条款**（截至 `2026-12-22` 北京时间 UTC+8 核验，活动以官网实时页面为准）
+> **我是雷达喵，每天实核全球 AI 福利与官方排除条款**（截至 `2026-12-23` 北京时间 UTC+8 核验，活动以官网实时页面为准）
 
 ---
 
-## 🟢 截至 2026-12-22 核验有效 · 置顶大鱼直达（跨期不沉底）
+## 🟢 截至 2026-12-23 核验有效 · 置顶大鱼直达（跨期不沉底）
 
-1. **`S 级 · 限时体验`｜OpenAI · 顶配 GPT-6.3 Astra · 大模型测评站 Arena 限时免费聊（不绑卡）**  
-   🎁 $0 限时免费直聊 GPT-6.3 Astra（免绑卡） ｜ ⏰ 领取截止：`2026-12-22 02:00（北京时间）`  
-   👉 **[官网直达](https://arena.ai/)** · **[完整实操步骤](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-21.md)** ｜ 🔎 官网页面已核（2026-12-21 实核 Arena 官网）  
-   ⚠️ **谁不能领 / 关键避坑**：需海外网络访问；免费窗口至 2026-12-22 02:00（北京时间）结束，过期即停
-
-2. **`S 级 · 新客直连`｜蚂蚁数科大模型平台 · 新客送 1,000 Credit（约 2,000 次免费对话，国内直连不绑卡）**  
+1. **`S 级 · 新客直连`｜蚂蚁数科大模型平台 · 新客送 1,000 Credit（约 2,000 次免费对话，国内直连不绑卡）**  
    🎁 ¥0 / 约 2,000 次对话（1 个月有效，可接 API） ｜ ⏰ 领取截止：`新客注册赠额（有效期 1 个月，以官网为准）`  
    👉 **[官网直达](https://maas.antdigital.com/)** · **[完整实操步骤](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-21.md)** ｜ 🔎 官网页面已核（2026-12-21 实核 DTMaaS 官网）  
    ⚠️ **谁不能领 / 关键避坑**：限蚂蚁数科大模型平台新注册用户；不绑卡不自动续费，赠额 1 个月到期作废（配套互助池见 ldnav.xyz/maas）
 
-3. **`S- 级 · 教师专享`｜豆包工作 · 全国教师专享 6 个月会员（⚠️ 需在豆包电脑版领取）**  
+2. **`S- 级 · 教师专享`｜豆包工作 · 全国教师专享 6 个月会员（⚠️ 需在豆包电脑版领取）**  
    🎁 ¥0 / 6 个月（每月 ¥68 等价额度 ＋ 超百元创作包，以官网为准） ｜ ⏰ 领取截止：`2027-01-31（北京时间）`  
    👉 **[官网直达](https://www.doubao.com/education)** · **[完整实操步骤](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-11.md)** ｜ 🔎 官网规则已核（2026-12-13 核对原页与 4 条 FAQ）  
    ⚠️ **谁不能领 / 关键避坑**：非持证教师不可领；同账号/身份证/教资证号限领 1 次；手机端领不到，审核短信通知后须用「豆包电脑版 → 工作台 → 教师工作台」领取
 
-4. **`S 级 · 算力核弹`｜阿里魔搭 ModelScope · AMD MI300X 顶配云显卡 192G 显存 × 100 小时（免绑卡）**  
+3. **`S 级 · 算力核弹`｜阿里魔搭 ModelScope · AMD MI300X 顶配云显卡 192G 显存 × 100 小时（免绑卡）**  
    🎁 ¥0 / 192G 显存 × 100 小时（不开机不扣时长） ｜ ⏰ 领取截止：`2027-01-02 截止领取（北京时间）`  
    👉 **[官网直达](https://www.modelscope.cn/my/mynotebook/preset)** · **[完整实操步骤](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-21.md)** ｜ 🔎 官网页面已核（2026-12-21 实核魔搭云端工作台活动横幅）  
    ⚠️ **谁不能领 / 关键避坑**：需登录魔搭云端工作台点击顶部横幅授权领取；仅限 2027-01-02 前领，关机不扣时长，重要文件请做好持久化备份
 
-5. **`S- 级 · 开源专享`｜OpenAI · Codex 开源计划 · 核心维护者入选享 6 个月 ChatGPT Pro ＋ 开源 API 额度**  
+4. **`S- 级 · 开源专享`｜OpenAI · Codex 开源计划 · 核心维护者入选享 6 个月 ChatGPT Pro ＋ 开源 API 额度**  
    🎁 $0 / 6 个月 ChatGPT Pro（含 Codex）＋ 开源 API 额度 ｜ ⏰ 领取截止：`按申请顺序滚动审核（以官网为准）`  
    👉 **[官网直达](https://openai.com/zh-Hans-CN/form/codex-for-oss/)** · **[完整实操步骤](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-14.md)** ｜ 🔎 官网规则已核（2026-12-14 核对 OpenAI 官方中文申请页）  
    ⚠️ **谁不能领 / 关键避坑**：面向关键开源软件主要/核心维护者，须公开 GitHub 主页与项目仓库并用关联 ChatGPT 邮箱填表，按顺序滚动审核，非普通贡献者普发
 
-6. **`S 级 · 免费直用`｜DeepSeek V4.1 · 双路径免费用（OpenCode 直用 ＋ 腾讯 WorkBuddy 国际版用到月底）**  
+5. **`S 级 · 免费直用`｜DeepSeek V4.1 · 双路径免费用（OpenCode 直用 ＋ 腾讯 WorkBuddy 国际版用到月底）**  
    🎁 ¥0 免费调用 DeepSeek V4.1（OpenCode 不存记录） ｜ ⏰ 领取截止：`WorkBuddy 国际版至 2026-12-31（北京时间）`  
    👉 **[官网直达](https://opencode.ai/docs/console/models/)** · **[完整实操步骤](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-21.md)** ｜ 🔎 官网文档已核（2026-12-21 核对 OpenCode 与 WorkBuddy）  
    ⚠️ **谁不能领 / 关键避坑**：OpenCode 免费档不保留聊天记录；腾讯 WorkBuddy 国际版需海外网络且限免至 2026-12-31
 
-7. **`S- 级 · 医护专享`｜豆包工作 · 医护专项计划 6 个月医疗体验套餐（每月 9,000 点）**  
+6. **`S- 级 · 医护专享`｜豆包工作 · 医护专项计划 6 个月医疗体验套餐（每月 9,000 点）**  
    🎁 ¥0 / 6 个月（到期不自动扣费，不含模型升级/免排队） ｜ ⏰ 领取截止：`2027-02-28（北京时间）`  
    👉 **[官网直达](https://www.doubao.com/healthcare)** · **[完整实操步骤](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-13.md)** ｜ 🔎 官网规则已核（2026-12-13 核对活动规则与 FAQ 全文）  
    ⚠️ **谁不能领 / 关键避坑**：仅限持有效执业证的医生和护士（在读医学生、药师、医技、无证规培暂不含）；鸿蒙不支持扫码，请在最新版豆包对话发送「我要参加医护认证」
 
-8. **`S- 级 · 实名直领`｜七牛云 Conatus · 实名认证每日免费 1 亿 Tokens（1M 上下文＋深度思考）**  
+7. **`S- 级 · 实名直领`｜七牛云 Conatus · 实名认证每日免费 1 亿 Tokens（1M 上下文＋深度思考）**  
    🎁 ¥0 / 每日 1 亿 Tokens（用尽自动停调不扣余额） ｜ ⏰ 领取截止：`2026-12-31（北京时间）`  
    👉 **[官网直达](https://www.qiniu.com/ai/free-models/conatus-2026)** · **[完整实操步骤](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-16.md)** ｜ 🔎 官网规则已核（2026-12-18 复核七牛云活动页）  
    ⚠️ **谁不能领 / 关键避坑**：需完成七牛云实名认证；仅限活动期内免费模型额度，到期不自动转付费
 
-9. **`A 级 · 实名直领`｜阿里魔搭 ModelScope · 免费 24G 显存独显云端 GPU（36 小时＋100G 持久硬盘）**  
+8. **`A 级 · 实名直领`｜阿里魔搭 ModelScope · 免费 24G 显存独显云端 GPU（36 小时＋100G 持久硬盘）**  
    🎁 ¥0 / 36 小时 24G 独显＋长期免费 CPU（免绑卡） ｜ ⏰ 领取截止：`长期免费档（以官网控制台为准）`  
    👉 **[官网直达](https://www.modelscope.cn/my/mynotebook/preset)** · **[完整实操步骤](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-17.md)** ｜ 🔎 实机已测（2026-12-17 真机验卡 nvidia-smi）  
    ⚠️ **谁不能领 / 关键避坑**：需绑阿里云实名账号（免绑银行卡）；单次最长开 10 小时且空闲 1 小时自动关机，文件务必存 /mnt/workspace 防丢失，晚间偶发排队
 
-10. **`S- 级 · 特惠活动`｜超算互联网 · ¥0.1 购 1 亿 Tokens（新客抢 DeepSeek / 老客买 GLM）**  
+9. **`S- 级 · 特惠活动`｜超算互联网 · ¥0.1 购 1 亿 Tokens（新客抢 DeepSeek / 老客买 GLM）**  
    🎁 ¥0.1 / 1 亿 Tokens（生效后 30 天有效） ｜ ⏰ 领取截止：`2026-12-31 23:59（北京时间）`  
    👉 **[官网直达](https://www.scnet.cn/home/subject/maas/index.html)** · **[完整实操步骤](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-18.md)** ｜ 🔎 官网规则已核（2026-12-18 核对官方专场页）  
    ⚠️ **谁不能领 / 关键避坑**：新客每天 10:00 抢首单（6 款合计限购 1 次），老客去精品特惠找 GLM 专享；平台另送的新客赠包耗尽后会自动扣现金余额，请务必设好用完即停
 
-👉 **[查看全部 31 条核验有效福利总表（daily-manuals）](https://github.com/ai-deal-radar/daily-manuals)**
+👉 **[查看全部 30 条核验有效福利总表（daily-manuals）](https://github.com/ai-deal-radar/daily-manuals)**
 
 ---
 
