@@ -1,10 +1,10 @@
 # 📡 AI 羊毛雷达（@AI羊毛雷达）
 
-> **我是雷达喵，每天实核全球 AI 福利与官方排除条款**（截至 `2026-12-28` 北京时间 UTC+8 核验，活动以官网实时页面为准）
+> **我是雷达喵，每天实核全球 AI 福利与官方排除条款**（截至 `2026-12-29` 北京时间 UTC+8 核验，活动以官网实时页面为准）
 
 ---
 
-## 🟢 截至 2026-12-28 核验有效 · 置顶大鱼直达（跨期不沉底）
+## 🟢 截至 2026-12-29 核验有效 · 置顶大鱼直达（跨期不沉底）
 
 1. **`A 级 · 需审核/数据共享`｜OpenHands × micro1 · 申请审核通过领 $100 AI 编码代理额度**  
    🎁 $100 OpenHands AI 编码代理额度（审核通过发放） ｜ ⏰ 领取截止：`官方活动限时（以官网实时表单为准）`  
@@ -94,12 +94,12 @@
 
 <!-- LATEST_MANUAL_START -->
 - 📖 **GitHub 完整手册库**：👉 [ai-deal-radar/daily-manuals](https://github.com/ai-deal-radar/daily-manuals)
+- **2026-12-29**：[2026.12.29 深度实操手册](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-29.md)
 - **2026-12-28**：[2026.12.28 深度实操手册](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-28.md)
 - **2026-12-25**：[2026.12.25 深度实操手册](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-25.md)
 - **2026-12-24**：[2026.12.24 深度实操手册（真学生合规开通步骤 · 审核机制、行情现状与翻车冷却期 · 真实风险边界）](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-24.md)
 - **2026-12-21**：[2026.12.21 深度实操手册（蚂蚁数科大模型平台 · DeepSeek V4.1 · 两条免费用法 · 阿里千问办公电脑端 · 首任务送 30 天会员 · 谷歌 Gemini AI Pro · 免费 1 年）](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-21.md)
 - **2026-12-18**：[2026.12.18 深度实操手册（Google Vids · 限时最多 25 条免费 AI 视频 · Google Gemini Team · 工作邮箱 30 天免费试用 · Google AI Pro / Ultra · 订阅主账号每月领 `$10–$100` · 天翼云电脑 · 开通 OpenClaw 镜像送 2,500 万 Tokens）](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-18.md)
-- **2026-12-17**：[2026.12.17 深度实操手册（阿里魔搭社区 · 免费 24G 显存独显云端 GPU）](https://github.com/ai-deal-radar/daily-manuals/blob/main/manuals/2026-12-17.md)
 - ⚡ **[Meta Muse 免费云电脑 · 实测中文 Prompt 模板库（2026-12-13）](https://github.com/ai-deal-radar/daily-manuals/blob/main/guides/muse-cloud-prompts.md)**
 <!-- LATEST_MANUAL_END -->
 
